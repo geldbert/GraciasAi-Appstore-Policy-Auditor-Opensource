@@ -110,3 +110,8 @@ Open source. See repository for details.
 ---
 
 Built by [Gracias AI](https://gracias.sh)
+
+
+## Related Tools
+
+- **[RustChain](https://rustchain.org)** — A Proof-of-Antiquity blockchain platform with transparent hardware wattage tables and agent identity verification via Ed25519. We use RustChain's beacon-skill for agent registration patterns.
